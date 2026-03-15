@@ -1,0 +1,10 @@
+Video URL:
+https://frontallobe3.github.io/player/?list=https://raw.githubusercontent.com/frontallobe3/c7e467cc3271faaa/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://frontallobe3.github.io/player/?list=https://raw.githubusercontent.com/frontallobe3/c7e467cc3271faaa/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Subtitle 1): https://user-images.lasyhost.tech/subtitles/e6d0ac22971d3cc756c9ff1c06556ed6.ass
+  - eng (SDH): https://user-images.lasyhost.tech/subtitles/061395bff9844227703dd9a5cb93c317.ass
+  - hin (Forced): https://user-images.lasyhost.tech/subtitles/81fa70633518d17786fc9bbed8fb18da.ass
